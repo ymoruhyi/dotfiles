@@ -150,6 +150,13 @@ hl.window_rule({
 	match = { class = "google-chrome" },
 	workspace = "2", -- "2 silent" to not automatically navigate to it
 })
+
+hl.window_rule({
+	name = "brave-to-ws2",
+	match = { class = "brave-browser" },
+	workspace = "2", -- "2 silent" to not automatically navigate to it
+})
+
 hl.window_rule({
 	name = "kitty-scroll-speed",
 	match = { class = "kitty" },
