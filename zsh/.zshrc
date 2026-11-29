@@ -28,3 +28,4 @@ eval "$(oh-my-posh init zsh --config /home/ymoruhyi/.local/share/oh-my-posh/them
 
 source /usr/share/zsh/plugins/zsh-autocomplete/zsh-autocomplete.plugin.zsh
 source /usr/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
+source /usr/share/zsh/plugins/ohmyzsh/plugins/ssh-agent/ssh-agent.plugin.zsh
