@@ -96,7 +96,7 @@ vim.keymap.set("n", "<leader>xX", function()
 	vim.diagnostic.setqflist({ open = true })
 end, { desc = "All diagnostics (quickfix list)" })
 
-vim.keymap.set("n", "<leader>td", function()
+vim.keymap.set("n", "<leader>dt", function()
 	local is_enabled = vim.diagnostic.is_enabled({ bufnr = 0 })
 	vim.diagnostic.enable(not is_enabled, { bufnr = 0 })
 	print("Diagnostics", is_enabled and "disabled" or "enabled")
