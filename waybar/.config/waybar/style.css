@@ -113,6 +113,8 @@ tooltip label {
 #power-profiles-daemon.performance { color: @red1; }
 #power-profiles-daemon.power-saver { color: @green; }
 
+#idle_inhibitor        { padding: 0 8px 0 0; }
+
 #battery {
   padding-right: 8px;
 }

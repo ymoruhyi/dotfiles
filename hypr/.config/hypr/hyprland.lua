@@ -13,7 +13,7 @@ local menu = "wofi --show drun"
 -------------------
 -- See https://wiki.hypr.land/configuring/core/autostart/
 hl.on("hyprland.start", function()
-	hl.exec_cmd("waybar & hyprpaper")
+	hl.exec_cmd("waybar & hyprpaper & hypridle")
 	hl.exec_cmd("systemctl --user start hyprpolkitagent.service 2>/dev/null || true")
 end)
 

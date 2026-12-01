@@ -12,6 +12,8 @@
       "custom/pipe",
       "power-profiles-daemon",
       "custom/pipe",
+      "idle_inhibitor",
+      "custom/pipe",
       "cpu",
       "custom/pipe",
       "memory",
@@ -25,6 +27,13 @@
       "clock",
       "group/tray-box"
     ],
+    "idle_inhibitor": {
+      "format": "{icon}",
+      "format-icons": {
+        "activated": "",
+        "deactivated": ""
+      }
+    },
     "group/tray-box": {
       "orientation": "horizontal",
       "modules": [
