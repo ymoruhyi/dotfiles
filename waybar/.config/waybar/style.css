@@ -1,0 +1,147 @@
+/* Gruber Darker palette (blazkowolf/gruber-darker.nvim) */
+@define-color fg       #e4e4e4;
+@define-color fg1      #f4f4ff;
+@define-color bg-1     #101010;
+@define-color bg       #181818;
+@define-color bg1      #282828;
+@define-color bg2      #453d41;
+@define-color bg3      #484848;
+@define-color bg4      #52494e;
+@define-color red      #f43841;
+@define-color red1     #ff4f58;
+@define-color green    #73d936;
+@define-color yellow   #ffdd33;
+@define-color brown    #cc8c3c;
+@define-color quartz   #95a99f;
+@define-color niagara  #96a6c8;
+@define-color niagara1 #565f73;
+@define-color wisteria #9e95c7;
+
+* {
+  font-family: DejaVuSansM Nerd Font;
+  font-size: 14px;
+}
+
+window#waybar {
+  background-color: @bg;
+  color: @fg;
+  border-bottom: 1px solid @bg1;
+  transition-property: background-color;
+  transition-duration: .5s;
+}
+
+window#waybar.hidden {
+  opacity: 0.2;
+}
+
+window#waybar.empty #window {
+  background-color: transparent;
+}
+
+tooltip {
+  background-color: @bg-1;
+  border: 1px solid @bg3;
+}
+
+tooltip label {
+  color: @fg;
+}
+
+/* ---------- Workspaces ---------- */
+
+#workspaces button {
+  padding: 0 6px;
+  color: @quartz;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  border-bottom: 2px solid transparent;
+  box-shadow: none;
+}
+
+#workspaces button:hover {
+  background: @bg1;
+  color: @fg1;
+}
+
+#workspaces button.active {
+  background-color: @bg2;
+  color: @yellow;
+  border-bottom: 2px solid @yellow;
+}
+
+#workspaces button.urgent {
+  background-color: @red;
+  color: @bg;
+}
+
+#window,
+#workspaces {
+  margin: 0 4px;
+}
+
+.modules-left {
+  padding: 0 7px;
+  background-color: @bg;
+}
+
+/* If workspaces is the leftmost module, omit left margin */
+.modules-left > widget:first-child > #workspaces {
+  margin-left: 0;
+}
+
+/* If workspaces is the rightmost module, omit right margin */
+.modules-right > widget:last-child > #workspaces {
+  margin-right: 0;
+}
+
+/* ---------- Right modules ---------- */
+
+#clock,
+#cpu,
+#memory,
+#temperature,
+#backlight,
+#pulseaudio,
+#window {
+  padding: 0 5px;
+}
+
+#pulseaudio.muted      { color: @niagara1; }
+
+#power-profiles-daemon             { padding: 0 10px 0 5px; }
+#power-profiles-daemon.performance { color: @red1; }
+#power-profiles-daemon.power-saver { color: @green; }
+
+#battery {
+  padding-right: 8px;
+}
+#battery.charging,
+#battery.plugged {
+  color: @green; 
+}
+
+#battery.warning:not(.charging)  { color: @brown; }
+#battery.critical:not(.charging) { color: @red; }
+
+/* ---------- Tray ---------- */
+#tray {
+  padding: 0 3px;
+}
+
+#tray > .needs-attention {
+  background-color: @red;
+}
+
+/* ---------- Misc ---------- */
+#custom-openbracket,
+#custom-closebracket {
+  margin: 0 5px;
+  color: @bg4;
+}
+
+#custom-pipe {
+  margin: 0 3px;
+  color: @bg4;
+}
+

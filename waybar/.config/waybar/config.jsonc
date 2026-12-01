@@ -1,0 +1,134 @@
+{
+  "height": 30,
+  "spacing": 4,
+    "modules-left": [
+      "hyprland/workspaces",
+      "group/window-box"
+    ],
+    "modules-center": [
+    ],
+    "modules-right": [
+      "pulseaudio",
+      "custom/pipe",
+      "power-profiles-daemon",
+      "custom/pipe",
+      "cpu",
+      "custom/pipe",
+      "memory",
+      "custom/pipe",
+      "temperature",
+      "custom/pipe",
+      "backlight",
+      "custom/pipe",
+      "battery",
+      "custom/pipe",
+      "clock",
+      "group/tray-box"
+    ],
+    "group/tray-box": {
+      "orientation": "horizontal",
+      "modules": [
+        "custom/openbracket",
+        "tray",
+        "custom/closebracket"
+      ]
+    },
+    "group/window-box": {
+      "orientation": "horizontal",
+      "modules": [
+        "custom/openbracket",
+        "hyprland/window",
+        "custom/closebracket"
+      ]
+    },
+    "hyprland/window": {
+      "format": "{title}",
+      "rewrite": {
+        "(.*) - Google Chrome": "$1"
+      }
+    },
+    "tray": {
+      "spacing": 10,
+      "icons": {
+        "blueman": "bluetooth"
+      }
+    },
+    "clock": {
+      "format": "{:%H:%M %d-%m-%Y}",
+      "tooltip": false
+    },
+    "cpu": {
+      "format": "CPU:{usage}%",
+      "tooltip": false
+    },
+    "memory": {
+      "format": "RAM:{}%",
+      "tooltip-format": "{used:0.1f}/{avail:0.1f} GiB"
+    },
+    "temperature": {
+        "critical-threshold": 80,
+        "format": "{temperatureC}°C",
+        "tooltip": false
+    },
+    "backlight": {
+      "device": "interl_backlight",
+      "format": "{percent}% {icon}",
+      "format-icons": ["", "", "", "", "", "", "", "", ""],
+      "min-brightness": 1,
+      "tooltip": false
+    },
+    "battery": {
+      "states": {
+        "warning": 30,
+        "critical": 15
+      },
+      "tooltip": false,
+      "format": "{capacity}% {icon}",
+      "format-full": "{capacity}% {icon}",
+      "format-charging": "{capacity}% 󰃨",
+      "format-plugged": "{capacity}% ",
+      "format-alt": "{time} {icon}",
+        "format-icons": ["", "", "", "", ""]
+    },
+    "power-profiles-daemon": {
+      "format": "{icon}",
+      "tooltip-format": "Power profile: {profile}\nCPU driver: {cpu_driver}\nPlatform driver: {platform_driver}",
+      "tooltip": true,
+      "format-icons": {
+        "default": "",
+        "performance": "",
+        "balanced": "",
+        "power-saver": ""
+      }
+    },
+    "pulseaudio": {
+      "format": "{volume}% {icon}  {format_source}",
+      "format-bluetooth": "{volume}% {icon}  {format_source}",
+      "format-bluetooth-muted": "󰅶 {icon}  {format_source}",
+      "format-muted": "󰅶 {format_source}",
+      "format-source": "{volume}% ",
+      "format-source-muted": "",
+      "format-icons": {
+        "headphone": "",
+        "hands-free": "󰂑",
+        "headset": "󰂑",
+        "phone": "",
+        "portable": "",
+        "car": "",
+        "default": ["", "", ""]
+      },
+      "on-click": "pavucontrol"
+    },
+    "custom/openbracket": {
+      "format": "[",
+        "tooltip": false
+    },
+    "custom/closebracket": {
+      "format": "]",
+      "tooltip": false
+    },
+    "custom/pipe": {
+      "format": "|",
+      "tooltip": false
+    }
+}

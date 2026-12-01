@@ -7,6 +7,8 @@ stow -t ~ tmux
 stow -t ~ kitty
 stow -t ~ zsh
 stow -t ~ hypr
+stow -t ~ waybar
+stow -t ~ waypaper
 
 cp -rp .local/scripts $HOME/
 ```
