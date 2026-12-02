@@ -23,6 +23,7 @@ export PATH=$PATH:/home/ymoruhyi/.local/bin
 export PATH=$PATH:/home/ymoruhyi/.local/scripts
 export PATH=$PATH:/home/ymoruhyi/go/bin
 export MANPAGER='nvim +Man!'
+export GRIM_DEFAULT_DIR=$HOME/Pictures
 
 eval "$(oh-my-posh init zsh --config /home/ymoruhyi/.local/share/oh-my-posh/themes/gruber-darker-mine.omp.json)"
 

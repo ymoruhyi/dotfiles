@@ -9,6 +9,7 @@ stow -t ~ zsh
 stow -t ~ hypr
 stow -t ~ waybar
 stow -t ~ waypaper
+stow -t ~ swappy
 
 cp -rp .local/scripts $HOME/
 
