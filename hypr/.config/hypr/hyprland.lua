@@ -195,6 +195,9 @@ hl.config({
 		session_lock_xray = true,
 		session_lock_blur = true,
 	},
+	render = {
+		cm_auto_hdr = 0, -- set to 1 to enable switching to HDR in fullscreen mode; keep 0 for everyday use in SDR mode
+	},
 })
 
 ----------------
